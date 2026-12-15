@@ -12,9 +12,9 @@ Final-year Computer Science student at **UNSW Sydney** (graduating 2027). I buil
 
 ### Tech
 
-**Languages:** Python · C++ · SQL · JavaScript · Java · C
-**Frameworks & libraries:** React · FastAPI · scikit-learn · LightGBM · pandas · sentence-transformers · FAISS
-**Tools:** PostgreSQL · Git · GitHub Actions · pytest · Jira · Agile/Scrum
+- **Languages:** Python · C++ · SQL · JavaScript · Java · C
+- **Frameworks & libraries:** React · FastAPI · scikit-learn · LightGBM · pandas · sentence-transformers · FAISS
+- **Tools:** PostgreSQL · Git · GitHub Actions · pytest · Jira · Agile/Scrum
 
 ### Experience
 
